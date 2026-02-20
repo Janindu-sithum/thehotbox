@@ -8,29 +8,22 @@
         :root { --primary: #ff0055; --bg: #0b0b0b; --card: #1a1a1a; }
         body { background-color: var(--bg); color: white; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; text-align: center; margin: 0; padding: 0; }
         
-        /* Nav Bar Style */
-        nav { background: var(--card); padding: 15px 25px; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #333; box-shadow: 0 2px 10px rgba(0,0,0,0.5); }
-        nav .logo { font-weight: bold; color: var(--primary); font-size: 22px; text-decoration: none; letter-spacing: 1px; }
-        nav .admin-link { color: #888; text-decoration: none; font-size: 13px; border: 1px solid #444; padding: 6px 15px; border-radius: 5px; transition: 0.3s; }
-        nav .admin-link:hover { color: white; border-color: var(--primary); background: rgba(255,0,85,0.1); }
+        nav { background: var(--card); padding: 15px 25px; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #333; }
+        nav .logo { font-weight: bold; color: var(--primary); font-size: 22px; text-decoration: none; }
+        nav .admin-link { color: #888; text-decoration: none; font-size: 13px; border: 1px solid #444; padding: 6px 15px; border-radius: 5px; }
 
         .container { padding: 30px 15px; }
         .card { max-width: 480px; margin: 0 auto; background: var(--card); padding: 35px; border-radius: 25px; border: 1px solid #333; box-shadow: 0 15px 35px rgba(255,0,85,0.15); }
-        h1 { color: var(--primary); font-size: 26px; margin-bottom: 15px; }
-        p { color: #ccc; line-height: 1.6; }
+        h1 { color: var(--primary); font-size: 26px; }
         
-        .btn { display: block; width: 100%; padding: 18px; background: linear-gradient(135deg, #ff0055, #ff4757); color: white; text-decoration: none; border-radius: 12px; font-weight: bold; font-size: 18px; border: none; cursor: pointer; margin-top: 25px; transition: 0.2s; box-shadow: 0 5px 15px rgba(255,0,85,0.3); }
-        .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(255,0,85,0.4); }
-        .btn:active { transform: translateY(0); }
+        .btn { display: block; width: 100%; padding: 18px; background: linear-gradient(135deg, #ff0055, #ff4757); color: white; border-radius: 12px; font-weight: bold; font-size: 18px; border: none; cursor: pointer; margin-top: 25px; transition: 0.2s; }
+        .btn:hover { transform: translateY(-2px); opacity: 0.9; }
 
-        input { width: 100%; padding: 14px; margin: 12px 0; background: #222; border: 1px solid #444; color: #fff; border-radius: 10px; font-size: 15px; box-sizing: border-box; }
-        input:focus { border-color: var(--primary); outline: none; }
-
+        input { width: 100%; padding: 14px; margin: 12px 0; background: #222; border: 1px solid #444; color: #fff; border-radius: 10px; box-sizing: border-box; }
         .hidden { display: none; }
-        #timer { font-size: 70px; color: #ffeb3b; font-weight: bold; margin: 25px 0; text-shadow: 0 0 15px rgba(255,235,59,0.3); }
+        #timer { font-size: 70px; color: #ffeb3b; font-weight: bold; margin: 25px 0; }
         
-        #finalLink { background: #000; padding: 15px; word-break: break-all; color: #00ff00; border-radius: 10px; margin-top: 25px; border: 1px dashed #00ff00; font-family: 'Courier New', monospace; font-size: 13px; cursor: pointer; }
-        .status-badge { display: inline-block; background: rgba(0,255,0,0.1); color: #00ff00; padding: 4px 12px; border-radius: 20px; font-size: 12px; margin-bottom: 10px; }
+        #finalLink { background: #000; padding: 15px; word-break: break-all; color: #00ff00; border-radius: 10px; margin-top: 25px; border: 1px dashed #00ff00; font-family: monospace; font-size: 13px; cursor: pointer; }
     </style>
 </head>
 <body>
@@ -43,56 +36,62 @@
     <div class="container">
         <div id="userView" class="card">
             <h1 id="actressName">Exclusive Content Hub 🫦</h1>
-            <p>මෙම ඇල්බමය නැරඹීමට පහත බොත්තම එබූ පසු තත්පර 10ක් රැඳී සිටින්න.</p>
+            <p>මෙම වීඩියෝව නැරඹීමට පහත බොත්තම එබූ පසු තත්පර 10ක් රැඳී සිටින්න්න.</p>
             
             <div id="step1">
                 <button class="btn" onclick="startProcess()">Unlock Full Access 🔓</button>
             </div>
 
             <div id="step2" class="hidden">
-                <p>පද්ධතිය පරීක්ෂා කරමින් පවතී...<br><span style="font-size: 12px; color: #ff0055;">(Ads will open in a new tab)</span></p>
+                <p>පද්ධතිය පරීක්ෂා කරමින් පවතී...<br><span style="font-size: 12px; color: #ff0055;">(ඇඩ් එකක් අලුත් ටැබ් එකක ඕපන් වේවි)</span></p>
                 <div id="timer">10</div>
             </div>
 
             <div id="step3" class="hidden">
-                <div class="status-badge">Verification Complete</div>
-                <h2 style="color:#00ff00; margin-top: 0;">Link Ready! 🔥</h2>
+                <h2 style="color:#00ff00">Link Ready! 🔥</h2>
                 <button class="btn" onclick="redirectFinal()" style="background: #27ae60;">Go to Telegram Now 🔞</button>
             </div>
         </div>
 
         <div id="adminView" class="card hidden">
-            <h1 style="margin-bottom: 25px;">🛠️ Generator Admin</h1>
-            
+            <h1>🛠️ Link Generator</h1>
             <div id="loginForm">
-                <input type="password" id="passInput" placeholder="Enter Admin Password">
-                <button class="btn" onclick="loginAdmin()">Login to Dashboard</button>
+                <input type="password" id="passInput" placeholder="Password (yako123)">
+                <button class="btn" onclick="loginAdmin()">Login</button>
             </div>
 
             <div id="generatorForm" class="hidden">
-                <div class="status-badge">Authenticated Access</div>
-                <input type="text" id="nameIn" placeholder="Actress Name (e.g. Samadhi)">
+                <input type="text" id="nameIn" placeholder="Actress Name (සිංහලෙන් වුනත් පුළුවන්)">
                 <input type="text" id="targetIn" placeholder="Telegram Content Link">
                 <input type="text" id="adIn" placeholder="Adsterra Direct Link" value="https://www.effectivegatecpm.com/wvz6gcni?key=7efd0cd813660eaa8e02858462f4617a">
-                <button class="btn" onclick="generateLink()">Generate Viral Link</button>
+                <button class="btn" onclick="generateLink()">Generate Pro Link</button>
                 <div id="finalLink" class="hidden" onclick="copyText()"></div>
-                <p style="font-size: 11px; color: #888; margin-top: 10px;">Click the box above to copy the link.</p>
+                <p style="font-size: 11px; color: #888; margin-top: 10px;">Link එක උඩ click කරලා copy කරගන්න.</p>
             </div>
         </div>
     </div>
 
 <script>
-    // URL එකෙන් පරාමිති කියවීම
+    // Unicode Support සහිත Base64 Encoding
+    function base64Encode(str) {
+        return btoa(encodeURIComponent(str).replace(/%([0-9A-F]{2})/g, (match, p1) => String.fromCharCode('0x' + p1)));
+    }
+
+    function base64Decode(str) {
+        return decodeURIComponent(atob(str).split('').map(c => '%' + ('00' + c.charCodeAt(0).toString(16)).slice(-2)).join(''));
+    }
+
     const params = new URLSearchParams(window.location.search);
     const n = params.get('n');
     const to = params.get('to');
     const ad = params.get('ad');
 
-    // Default Ad Link එක (උඹ දුන්න එක)
     const defaultAd = "https://www.effectivegatecpm.com/wvz6gcni?key=7efd0cd813660eaa8e02858462f4617a";
 
     if (n) {
-        document.getElementById('actressName').innerText = atob(n) + " Exclusive Leaks 🫦";
+        try {
+            document.getElementById('actressName').innerText = base64Decode(n) + " Exclusive Leaks 🫦";
+        } catch(e) { console.error("Decode error"); }
     }
 
     function openAdmin() {
@@ -101,13 +100,10 @@
     }
 
     function loginAdmin() {
-        const p = document.getElementById('passInput').value;
-        if (p === "yako123") {
+        if (document.getElementById('passInput').value === "yako123") {
             document.getElementById('loginForm').classList.add('hidden');
             document.getElementById('generatorForm').classList.remove('hidden');
-        } else {
-            alert("වැරදි මුරපදයකි!");
-        }
+        } else { alert("මුරපදය වැරදියි!"); }
     }
 
     function generateLink() {
@@ -117,21 +113,17 @@
         
         if (name && target && adLink) {
             const base = window.location.origin + window.location.pathname;
-            const final = `${base}?n=${btoa(name)}&to=${btoa(target)}&ad=${btoa(adLink)}`;
+            // මෙතන තමයි අලුත් encode function එක පාවිච්චි කරන්නේ
+            const final = `${base}?n=${base64Encode(name)}&to=${base64Encode(target)}&ad=${base64Encode(adLink)}`;
             const resBox = document.getElementById('finalLink');
             resBox.innerText = final;
             resBox.classList.remove('hidden');
-        } else {
-            alert("සියලුම විස්තර පුරවන්න!");
-        }
+        } else { alert("සියල්ල පුරවන්න!"); }
     }
 
     function startProcess() {
-        const adToOpen = ad ? atob(ad) : defaultAd;
-        
-        // අලුත් ටැබ් එකක ඇඩ් එක ඕපන් කිරීම
+        const adToOpen = ad ? base64Decode(ad) : defaultAd;
         window.open(adToOpen, '_blank');
-
         document.getElementById('step1').classList.add('hidden');
         document.getElementById('step2').classList.remove('hidden');
         
@@ -148,17 +140,13 @@
     }
 
     function redirectFinal() {
-        if (to) {
-            window.location.href = atob(to);
-        } else {
-            alert("අවසාන ලින්ක් එක හමු නොවීය!");
-        }
+        if (to) window.location.href = base64Decode(to);
     }
 
     function copyText() {
         const txt = document.getElementById('finalLink').innerText;
         navigator.clipboard.writeText(txt);
-        alert("Link Copied Successfully!");
+        alert("Link එක Copy කරගත්තා!");
     }
 </script>
 
