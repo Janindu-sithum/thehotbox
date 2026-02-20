@@ -1,28 +1,36 @@
 <!DOCTYPE html>
 <html lang="si">
 <head>
-    <script src="https://pl28754313.effectivegatecpm.com/a4/bc/e7/a4bce73138c8f8875098630a31c58721.js"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SL Exclusive Content Hub</title>
     <style>
-        body { background-color: #0b0b0b; color: white; font-family: 'Segoe UI', sans-serif; text-align: center; margin: 0; padding: 0; }
+        :root { --primary: #ff0055; --bg: #0b0b0b; --card: #1a1a1a; }
+        body { background-color: var(--bg); color: white; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; text-align: center; margin: 0; padding: 0; }
         
-        /* Navigation Bar */
-        nav { background: #1a1a1a; padding: 15px 20px; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #333; }
-        nav .logo { font-weight: bold; color: #ff0055; font-size: 20px; text-decoration: none; }
-        nav .admin-link { color: #888; text-decoration: none; font-size: 14px; border: 1px solid #444; padding: 5px 12px; border-radius: 5px; transition: 0.3s; }
-        nav .admin-link:hover { color: white; border-color: #ff0055; }
+        /* Nav Bar Style */
+        nav { background: var(--card); padding: 15px 25px; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #333; box-shadow: 0 2px 10px rgba(0,0,0,0.5); }
+        nav .logo { font-weight: bold; color: var(--primary); font-size: 22px; text-decoration: none; letter-spacing: 1px; }
+        nav .admin-link { color: #888; text-decoration: none; font-size: 13px; border: 1px solid #444; padding: 6px 15px; border-radius: 5px; transition: 0.3s; }
+        nav .admin-link:hover { color: white; border-color: var(--primary); background: rgba(255,0,85,0.1); }
 
-        .container { padding: 20px; }
-        .card { max-width: 450px; margin: 20px auto; background: #1a1a1a; padding: 30px; border-radius: 20px; border: 1px solid #333; box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
-        h1 { color: #ff0055; font-size: 24px; margin-bottom: 20px; }
-        .btn { display: block; width: 100%; padding: 15px; background: linear-gradient(90deg, #ff0055, #ff4757); color: white; text-decoration: none; border-radius: 50px; font-weight: bold; font-size: 18px; border: none; cursor: pointer; margin-top: 20px; }
-        input { width: 90%; padding: 12px; margin: 10px 0; background: #222; border: 1px solid #444; color: #fff; border-radius: 8px; font-size: 16px; }
+        .container { padding: 30px 15px; }
+        .card { max-width: 480px; margin: 0 auto; background: var(--card); padding: 35px; border-radius: 25px; border: 1px solid #333; box-shadow: 0 15px 35px rgba(255,0,85,0.15); }
+        h1 { color: var(--primary); font-size: 26px; margin-bottom: 15px; }
+        p { color: #ccc; line-height: 1.6; }
+        
+        .btn { display: block; width: 100%; padding: 18px; background: linear-gradient(135deg, #ff0055, #ff4757); color: white; text-decoration: none; border-radius: 12px; font-weight: bold; font-size: 18px; border: none; cursor: pointer; margin-top: 25px; transition: 0.2s; box-shadow: 0 5px 15px rgba(255,0,85,0.3); }
+        .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(255,0,85,0.4); }
+        .btn:active { transform: translateY(0); }
+
+        input { width: 100%; padding: 14px; margin: 12px 0; background: #222; border: 1px solid #444; color: #fff; border-radius: 10px; font-size: 15px; box-sizing: border-box; }
+        input:focus { border-color: var(--primary); outline: none; }
+
         .hidden { display: none; }
-        #timer { font-size: 50px; color: #ffeb3b; font-weight: bold; margin: 20px 0; }
-        .ad-box { width: 100%; min-height: 250px; background: #222; margin: 20px 0; border: 1px dashed #555; display: flex; align-items: center; justify-content: center; border-radius: 10px; }
-        #finalLink { background: #000; padding: 15px; word-break: break-all; color: #00ff00; border-radius: 10px; margin-top: 20px; border: 1px solid #00ff00; font-family: monospace; font-size: 13px; cursor: pointer; }
+        #timer { font-size: 70px; color: #ffeb3b; font-weight: bold; margin: 25px 0; text-shadow: 0 0 15px rgba(255,235,59,0.3); }
+        
+        #finalLink { background: #000; padding: 15px; word-break: break-all; color: #00ff00; border-radius: 10px; margin-top: 25px; border: 1px dashed #00ff00; font-family: 'Courier New', monospace; font-size: 13px; cursor: pointer; }
+        .status-badge { display: inline-block; background: rgba(0,255,0,0.1); color: #00ff00; padding: 4px 12px; border-radius: 20px; font-size: 12px; margin-bottom: 10px; }
     </style>
 </head>
 <body>
@@ -34,80 +42,59 @@
 
     <div class="container">
         <div id="userView" class="card">
-            <h1 id="actressName">Sri Lankan Exclusive Leaks 🫦</h1>
-            <p>සම්පූර්ණ වීඩියෝ සහ ෆොටෝ බලන්න පහත පියවර සම්පූර්ණ කරන්න.</p>
+            <h1 id="actressName">Exclusive Content Hub 🫦</h1>
+            <p>මෙම ඇල්බමය නැරඹීමට පහත බොත්තම එබූ පසු තත්පර 10ක් රැඳී සිටින්න.</p>
             
-            <div class="ad-box">
-                <p style="color:#666">
-                    <script>
-  atOptions = {
-    'key' : '379b5e01fa0b854e4c69f1d5a560dec6',
-    'format' : 'iframe',
-    'height' : 300,
-    'width' : 160,
-    'params' : {}
-  };
-</script>
-<script src="https://www.highperformanceformat.com/379b5e01fa0b854e4c69f1d5a560dec6/invoke.js"></script>
-                </p>
-            </div>
-
             <div id="step1">
-                <button class="btn" onclick="startTimer()">Unlock Full Content (10s)</button>
+                <button class="btn" onclick="startProcess()">Unlock Full Access 🔓</button>
             </div>
 
             <div id="step2" class="hidden">
-                <p>පද්ධතිය පරීක්ෂා කරයි. කරුණාකර රැඳී සිටින්න...</p>
+                <p>පද්ධතිය පරීක්ෂා කරමින් පවතී...<br><span style="font-size: 12px; color: #ff0055;">(Ads will open in a new tab)</span></p>
                 <div id="timer">10</div>
-                <div class="ad-box">
-                    <p style="color:#666">
-                        <script>
-  atOptions = {
-    'key' : '379b5e01fa0b854e4c69f1d5a560dec6',
-    'format' : 'iframe',
-    'height' : 300,
-    'width' : 160,
-    'params' : {}
-  };
-</script>
-<script src="https://www.highperformanceformat.com/379b5e01fa0b854e4c69f1d5a560dec6/invoke.js"></script>
-                    </p>
-                </div>
             </div>
 
             <div id="step3" class="hidden">
-                <h2 style="color:#00ff00">සාර්ථකයි! ✅</h2>
-                <button class="btn" onclick="redirectFinal()">Get Telegram Link Now 🔞</button>
+                <div class="status-badge">Verification Complete</div>
+                <h2 style="color:#00ff00; margin-top: 0;">Link Ready! 🔥</h2>
+                <button class="btn" onclick="redirectFinal()" style="background: #27ae60;">Go to Telegram Now 🔞</button>
             </div>
         </div>
 
-        <div id="adminView" class="card hidden" style="border-color: #ff0055;">
-            <h1>🛠️ Admin Panel</h1>
+        <div id="adminView" class="card hidden">
+            <h1 style="margin-bottom: 25px;">🛠️ Generator Admin</h1>
+            
             <div id="loginForm">
                 <input type="password" id="passInput" placeholder="Enter Admin Password">
-                <button class="btn" onclick="loginAdmin()">Login to Generator</button>
+                <button class="btn" onclick="loginAdmin()">Login to Dashboard</button>
             </div>
+
             <div id="generatorForm" class="hidden">
-                <p style="color: #00ff00;">Authenticated ✓</p>
-                <input type="text" id="nameIn" placeholder="Actress Name">
-                <input type="text" id="targetIn" placeholder="Telegram Link">
-                <button class="btn" onclick="generateLink()">Generate Link</button>
-                <div id="finalLink" class="hidden" onclick="copyToClipboard()"></div>
+                <div class="status-badge">Authenticated Access</div>
+                <input type="text" id="nameIn" placeholder="Actress Name (e.g. Samadhi)">
+                <input type="text" id="targetIn" placeholder="Telegram Content Link">
+                <input type="text" id="adIn" placeholder="Adsterra Direct Link" value="https://www.effectivegatecpm.com/wvz6gcni?key=7efd0cd813660eaa8e02858462f4617a">
+                <button class="btn" onclick="generateLink()">Generate Viral Link</button>
+                <div id="finalLink" class="hidden" onclick="copyText()"></div>
+                <p style="font-size: 11px; color: #888; margin-top: 10px;">Click the box above to copy the link.</p>
             </div>
         </div>
     </div>
 
 <script>
+    // URL එකෙන් පරාමිති කියවීම
     const params = new URLSearchParams(window.location.search);
     const n = params.get('n');
     const to = params.get('to');
+    const ad = params.get('ad');
 
-    // ලින්ක් එක හරහා එන දත්ත පෙන්වීම
-    if (n && to) {
+    // Default Ad Link එක (උඹ දුන්න එක)
+    const defaultAd = "https://www.effectivegatecpm.com/wvz6gcni?key=7efd0cd813660eaa8e02858462f4617a";
+
+    if (n) {
         document.getElementById('actressName').innerText = atob(n) + " Exclusive Leaks 🫦";
     }
 
-    // Nav Bar එකෙන් Admin Panel එකට යන හැටි
     function openAdmin() {
         document.getElementById('userView').classList.add('hidden');
         document.getElementById('adminView').classList.remove('hidden');
@@ -115,35 +102,39 @@
 
     function loginAdmin() {
         const p = document.getElementById('passInput').value;
-        if (p === "yako123") { // උඹේ Password එක
+        if (p === "yako123") {
             document.getElementById('loginForm').classList.add('hidden');
             document.getElementById('generatorForm').classList.remove('hidden');
         } else {
-            alert("වැරදි පාස්වර්ඩ් එකක්!");
+            alert("වැරදි මුරපදයකි!");
         }
     }
 
     function generateLink() {
         const name = document.getElementById('nameIn').value;
         const target = document.getElementById('targetIn').value;
-        if (name && target) {
-            const base = window.location.href.split('?')[0];
-            const final = `${base}?n=${btoa(name)}&to=${btoa(target)}`;
+        const adLink = document.getElementById('adIn').value;
+        
+        if (name && target && adLink) {
+            const base = window.location.origin + window.location.pathname;
+            const final = `${base}?n=${btoa(name)}&to=${btoa(target)}&ad=${btoa(adLink)}`;
             const resBox = document.getElementById('finalLink');
             resBox.innerText = final;
             resBox.classList.remove('hidden');
+        } else {
+            alert("සියලුම විස්තර පුරවන්න!");
         }
     }
 
-    function copyToClipboard() {
-        const text = document.getElementById('finalLink').innerText;
-        navigator.clipboard.writeText(text);
-        alert("Link Copied!");
-    }
+    function startProcess() {
+        const adToOpen = ad ? atob(ad) : defaultAd;
+        
+        // අලුත් ටැබ් එකක ඇඩ් එක ඕපන් කිරීම
+        window.open(adToOpen, '_blank');
 
-    function startTimer() {
         document.getElementById('step1').classList.add('hidden');
         document.getElementById('step2').classList.remove('hidden');
+        
         let count = 10;
         const cd = setInterval(() => {
             count--;
@@ -157,11 +148,19 @@
     }
 
     function redirectFinal() {
-        if (to) { window.location.href = atob(to); }
+        if (to) {
+            window.location.href = atob(to);
+        } else {
+            alert("අවසාන ලින්ක් එක හමු නොවීය!");
+        }
+    }
+
+    function copyText() {
+        const txt = document.getElementById('finalLink').innerText;
+        navigator.clipboard.writeText(txt);
+        alert("Link Copied Successfully!");
     }
 </script>
 
 </body>
-
 </html>
-
